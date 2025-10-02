@@ -1,5 +1,3 @@
-# Fixing Razer OrbWeaver (Part 1)
-
 This is my first personal blog post ever! I was inspired by my friend Josephine. She is one of the few developers I know that actually does developer stuff outside of work. After she completes a personal project, she will often make a blog post to remember what she did. I just forget. I won't forget anymore. That was the old me.
 
 Side note: I don't forget everything I've done. Just the things that I don't take pictures of to hang on my wall. Turns out that is most of my personal projects. Who knew my Hearthstone Battlegrounds plugin would be hard to photograph?
