@@ -1,4 +1,3 @@
 Welcome to the my blog!
 
-Here are all posts:
-* Razer Orbweaver fixing part 1
+See the blog posts on the right nav.
