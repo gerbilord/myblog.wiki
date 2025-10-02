@@ -1,28 +1,33 @@
+## Blog Background
 This is my first personal blog post ever! I was inspired by my friend Josephine. She is one of the few developers I know that actually does developer stuff outside of work. After she completes a personal project, she will often make a blog post to remember what she did. I just forget. I won't forget anymore. That was the old me.
 
 Side note: I don't forget everything I've done. Just the things that I don't take pictures of to hang on my wall. Turns out that is most of my personal projects. Who knew my Hearthstone Battlegrounds plugin would be hard to photograph?
 
 "Get on with it!"
 
-I have many varying keyboards. I keep getting new ones because the previous one isn't perfect. The only perfect device I've found is the Razer Orbweaver. It is a gaming keypad (while the other hand uses the mouse).
+## Orbweaver Background
+I have many varying keyboards. I keep getting new ones because the previous one isn't perfect. The only perfect device I've found is the Razer Orbweaver. It is a gaming keypad.
 
 <img width="326" height="300" alt="image" src="https://github.com/user-attachments/assets/829231ea-b4d8-4a74-bb72-21e003c59fdd" />
 
-It fits my hand so well, being curvy, and the thumb button is so well placed. It __feels__ amazing... or rather, I don't notice my fingers hurting after 10 hours of gaming.
+It fits my hand so well, being __curvy__, and the thumb button is so well placed. It __feels__ amazing... or rather, I don't notice my fingers hurting after 10 hours of gaming.
 
 My brother gifted me my first one in high school, which I still have. I've played many hours of Dota on that thing. I purchased another one for my home home.
 
-One day I was playing Deadlock, and I accidentally double jumped. Or in Dota I accidentally used my ultimate. What the heck is happening? Turns out my thumb button is jittery...chatty? Anyways, time to buy a new one... Except they don't make it anymore. And I'll be damned if I use the Razer Tartarus. That thing is garbage. I'll just use my Razer Orbweaver from home home. After a game, I was very angry to discover THE SHIFT KEY WAS BROKEN.
+One day I was playing Deadlock, and I accidentally double jumped. Or in Dota I accidentally used my ultimate. What the heck is happening? Turns out my thumb button is jittery...chatty? Anyways, it was broken, time to buy a new one... Except they don't make it anymore. And I'll be damned if I use the Razer Tartarus. That thing is garbage. I'll just use my Razer Orbweaver from home home. After a game with the other Orbweaver, I was very angry to discover THE SHIFT KEY WAS BROKEN.
 
-Sigh... I have been thinking about designing an open source version... but that will take a while, I'll just fix the ones I have. I honestly don't know why I didn't think of this before. I decided to fix the broken shift key first. It seems easier than the thumb button since its a standard mx switch. 
+Sigh... I have been thinking about designing an open source version... but that will take a while, I'll just fix the ones I have. I honestly don't know why I didn't think of this before. 
+
+## Fixing it
+I decided to fix the broken shift key first. It seems easier than the thumb button since the shift key standard mx switch. 
 
 Let's crack this bad boy open. I followed some guide online that was very lacking. I discovered undocumented screws after almost breaking the plastic off. But I eventually got it apart!
 
 <img width="240" height="190" alt="image" src="https://github.com/user-attachments/assets/071bfdac-0f97-48eb-85de-3cf0e1f09a4c" /> <img width="212" height="270" alt="image" src="https://github.com/user-attachments/assets/0dd769ae-808c-4da2-9040-dcdc7e2a5ba9" />
 
-We have the PCB. Time to desolder the switch. I was not expecting this LED to be imbedded in the switch. I'll have to take it off too!
+We have separated the PCB. Time to desolder the switch. I was not expecting this LED to be imbedded in the switch. I'll have to take it off too!
 
-I learned something from this experience. I knew I was not very good at soldering. But holy hell do I __suck__ at desoldering. I would heat up the solder, then by the time I carefully put the soldering iron down and picked up the pliers to pull the switch out, the solder was hard again. (I have purchased tools to hopefully help with my next desoldering experience).
+I learned something from this experience. I knew I was not very good at soldering. But holy hell do I __suck__ at desoldering. I would heat up the solder, then by the time I carefully put the soldering iron down and picked up the pliers to pull the switch out, the solder was hard again. I repeated this like 17 times. (I have purchased tools to hopefully help with my next desoldering experience).
 
 This is how it looked like after pulling with pliers.
 
