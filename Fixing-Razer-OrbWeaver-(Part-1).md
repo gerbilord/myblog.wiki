@@ -55,6 +55,7 @@ I think it will still work, but I was worried the cap wouldn't fit. So I scraped
 <img width="200" height="250" alt="image" src="https://github.com/user-attachments/assets/fb2063df-66fa-49f8-86ae-a90bc9a8b7a4" />
 
 After fighting with the ribbon cable, I was able to bring it to the computer to test the keys.
+
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/c6ae7d25-3d2e-4de9-9682-dc46c0a65132" />
 
 Praise be! it worked! I almost broke it putting it back together. But I managed, I even had 2 extra screws! Hope those weren't important...
