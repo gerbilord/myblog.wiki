@@ -4,7 +4,7 @@ Side note: I don't forget everything I've done. Just the things that I don't tak
 
 "Get on with it!"
 
-I have many varying keyboards. I keep getting new ones because the previous one isn't perfect. The only perfect device I've found is the Razer Orbweaver. It is a gaming keypad (while the left hand uses the mouse).
+I have many varying keyboards. I keep getting new ones because the previous one isn't perfect. The only perfect device I've found is the Razer Orbweaver. It is a gaming keypad (while the other hand uses the mouse).
 
 <img width="326" height="300" alt="image" src="https://github.com/user-attachments/assets/829231ea-b4d8-4a74-bb72-21e003c59fdd" />
 
