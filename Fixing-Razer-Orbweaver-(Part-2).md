@@ -9,7 +9,7 @@ Luckily, I have another orbweaver that I already opened up. And the button repla
 
 
 # Fixing it
-I cracked this bad boi open 2 weeks ago, then I had to wait for the part to arrive in the mail. The broken button is in the thumb area of the orbweaver. It is pretty small. 
+I cracked this bad boi open 2 weeks ago, then I had to wait for the part to arrive in the mail. The broken button is in the thumb area of the orbweaver. It is pretty small. <br>
 <img src="https://github.com/user-attachments/assets/58986ef3-98a3-4e3f-bfcd-f0d79b67c048" width="400"/>
 <img src="https://github.com/user-attachments/assets/91ef37d7-fcca-45d1-81a8-af656af2591c" width="400"/>
 
