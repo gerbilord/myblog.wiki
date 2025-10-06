@@ -42,7 +42,7 @@ It seems to work... But that's what I thought last time.
 
 Welp, I will assemble it. I accidentally dropped by bucket of screws on the floor while doing this. But I found most of them. Time to spend a few hours giving it a __real__ test.
 
-Okay, I'm back. I have played a few games of deadlock, it seems to be working! I am happy and proud once again! I'm a little scared it will stop working. I can't give myself fully, I have baggage from my last fix. But even if it fails, I'm glad I tried. But I think it will stay fixed this time! ;D
+Okay, I'm back. I have played a few games of deadlock, it seems to be working! I am happy proud once again! However, I can't give myself fully to my excitement, I have baggage from my last fix. I'm scared it will stop working. But even if it fails, I'm glad I tried. But I think it will stay fixed this time! ;D
 
 ![PXL_20251006_030938833](https://github.com/user-attachments/assets/df806a3e-4123-460c-8bdf-d2c503c16398)
 
