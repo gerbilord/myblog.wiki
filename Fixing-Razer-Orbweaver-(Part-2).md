@@ -40,7 +40,7 @@ Still probably too much solder... but it will probably work, and one of the guys
 Before putting it back together I'm going to test the button.  
 It seems to work... But that's what I thought last time.
 
-Welp, I will assemble it. I accidentally dropped by bucket of screws on the floor while doing this. But I found most of them.
+Welp, I will assemble it. I accidentally dropped by bucket of screws on the floor while doing this. But I found most of them. Time to spend a few hours giving it a __real__ test.
 
 I have played a few games of deadlock, it seems to be working! I am happy and proud once again! But I'm still a little scared it will stop working. Even if it fails, I'm glad I tried. But I think it will stay fixed this time! ;D
 
