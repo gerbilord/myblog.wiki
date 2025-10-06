@@ -13,7 +13,7 @@ I cracked this bad boi open 2 weeks ago, then I had to wait for the part to arri
 <img src="https://github.com/user-attachments/assets/58986ef3-98a3-4e3f-bfcd-f0d79b67c048" width="400"/>
 <img src="https://github.com/user-attachments/assets/91ef37d7-fcca-45d1-81a8-af656af2591c" width="400"/>
 
-I needed to replace this button. So I needed a replacement button. Searching for the part number didn't help, but I found [a youtube video](https://www.youtube.com/watch?v=Em9dzPsd-c8) of someone replacing it. They linked where to buy the part, but it was a 404. However, they __also__ linked a thread to an ambiguous forum where he found the button replacement suggestion. These people are the real heroes. extra2k, you just got yourself a 12th subscriber. Also bless andy3055 and sfukaya on 'Eevblog'.
+I needed to replace this button. So I needed a replacement button. Searching for the hieroglyphs engraved in the button's plastic didn't help. __But__ I found [a youtube video](https://www.youtube.com/watch?v=Em9dzPsd-c8) of someone replacing it. They linked where to buy the part, but it was a 404. However, they __also__ linked a thread to an ambiguous forum where they found the button replacement suggestion. These people are the real heroes. extra2k, you just got yourself a 12th subscriber. Also bless andy3055 and sfukaya on 'Eevblog'.
 
 1-2 weeks later, badda-bing badda-boom, the buttons in-my-room  
 <img src="https://github.com/user-attachments/assets/81cb0837-8ccd-4282-a5b6-86503f04e03c" width="200"/>
